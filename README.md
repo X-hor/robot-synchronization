@@ -261,7 +261,6 @@ The project has been tested with:
 - **Semaphores**: Synchronization primitives
 
 ## 🎓 Academic Context
-
 **Course**: Operating Systems  
 **Institution**: University of Medea  
 **Academic Year**: 2025/2026  
@@ -277,21 +276,6 @@ Full project documentation including:
 - Test results and observations
 
 See [docs/report.pdf](docs/report.pdf) for the complete report.
-
-## 🔮 Future Enhancements
-
-- [ ] Add obstacles on the grid
-- [ ] Implement pathfinding algorithms (A*, Dijkstra)
-- [ ] Support diagonal movements
-- [ ] Add robot priorities
-- [ ] Implement robot-to-robot communication
-- [ ] Add pause/resume functionality
-- [ ] Save/load simulation states
-- [ ] Performance profiling dashboard
-
-## 🐛 Known Issues
-
-None currently. If you find any bugs, please open an issue.
 
 ## 🤝 Contributing
 
@@ -314,20 +298,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - GitHub: [@X-hor](https://github.com/X-hor)
 - Project Link: [https://github.com/X-hor/robot-synchronization](https://github.com/X-hor/robot-synchronization)
 ```
-## 🙏 Acknowledgments
 
-- Course instructor for project guidance
-- Python threading documentation
-- Pygame community for excellent documentation
-- Operating Systems textbooks (Silberschatz, Tanenbaum)
-
-## 📚 References
-
-1. Silberschatz, A., Galvin, P. B., & Gagne, G. (2018). *Operating System Concepts*
-2. Python Threading Documentation: https://docs.python.org/3/library/threading.html
-3. Pygame Documentation: https://www.pygame.org/docs/
-
----
 
 ⭐ If you found this project helpful, please consider giving it a star!
 
