@@ -310,10 +310,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📧 Contact
 
 **LACHAB ABDELNOUR**  
-- Email: [your-email@example.com]
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Project Link: [https://github.com/yourusername/robot-synchronization](https://github.com/yourusername/robot-synchronization)
-
+- Email: lachab.abdelnour@gmail.com
+- GitHub: [@X-hor](https://github.com/X-hor)
+- Project Link: [https://github.com/X-hor/robot-synchronization](https://github.com/X-hor/robot-synchronization)
+```
 ## 🙏 Acknowledgments
 
 - Course instructor for project guidance
